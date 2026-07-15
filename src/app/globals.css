@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #020617;
+  --cyan: #22d3ee;
+  --emerald: #34d399;
+  --glass: rgba(2, 6, 23, 0.55);
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background: var(--bg);
+  color: #e2e8f0;
+  overflow: hidden;
+  font-family: "SF Pro Display", "Segoe UI", "Helvetica Neue", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.35);
+}
+
+button {
+  cursor: pointer;
+  font: inherit;
+}
+
+/* Premium scrollbars if any overflow panels grow */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 999px;
+}
